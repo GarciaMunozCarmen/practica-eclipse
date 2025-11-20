@@ -48,8 +48,20 @@ public class Meteorologia {
      * Mantén el orden y no toques el array original.
      */
     public static Lectura[] diasCalurosos(Lectura[] l, int umbralMax) {
-        // TODO
-        return new Lectura[0];
+    	int cuenta = 0;
+    	for (int i = 0; i < l.length; i++) {
+    		if(l[i].getMax() >= umbralMax) {
+    			cuenta ++;
+    		}
+		}
+    	Lectura[] calor = new Lectura[cuenta];
+    	int j = 0;
+    	for (int i = 0; i < l.length; i++) {
+    		if(l[i].getMax() >= umbralMax) {
+    			calor[j++] = l[i];
+    		}
+		}
+        return calor;
     }
 
 	    /**
