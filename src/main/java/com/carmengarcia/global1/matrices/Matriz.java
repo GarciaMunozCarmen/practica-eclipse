@@ -19,6 +19,7 @@ public class Matriz {
 				mayorMedia = medias[i];
 			}
 		}
+		
 		return mayorMedia;
 	}
 	public static int indiceFilaMayorMedia(double[] medias, double mayorMedia){
